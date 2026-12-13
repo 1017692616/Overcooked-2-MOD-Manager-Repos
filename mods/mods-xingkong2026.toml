@@ -1,6 +1,6 @@
 type = "mod"
 
-[[repositories]]
+[[mods]]
 enabled = true
 # 仓库基本信息
 name_i18n.zh-CN = "厨神秘典"
@@ -440,11 +440,11 @@ note_i18n.ja = """
 この MOD は遊びと練習のためのものです。スコア稼ぎや、ほかのプレイヤーの迷惑になる使い方は控えてください。
 """
 
-[[repository_sources]]
+[[mod_sources]]
 id = "repositories-xingkong2026"
 region = ""
 url = "https://raw.gitcode.com/xingkong123456/oc2-mods/raw/main/mods.toml"
-[repository_sources.nickname_i18n]
+[mod_sources.nickname_i18n]
 zh-CN = "其他MOD"
 zh-TW = "其他MOD"
 en = "Others MOD"
@@ -457,7 +457,7 @@ es-ES = "Otros MODs"
 ru = "Другие моды"
 pl = "Inne mody"
 pt-BR = "Outros mods"
-# [repository_sources.note_i18n]
+# [mod_sources.note_i18n]
 # zh-CN = "小红书 @星空 - ID: 2984656357"
 # zh-TW = "小红书 @星空 - ID: 2984656357"
 # en = "RedNote @星空 - ID: 2984656357"
