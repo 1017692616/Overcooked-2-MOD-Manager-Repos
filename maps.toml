@@ -64,6 +64,27 @@ pl = "Źródło map SHZ"
 pt-BR = "Fonte de mapas de SHZ"
 
 [[map_sources]]
+id = "maps-yeru773-winter"
+mode = "release-tags"
+provider = "github"
+username = "yeru773"
+repository = "winter"
+region = ""
+[map_sources.nickname_i18n]
+zh-CN = "绒绒的地图源"
+zh-TW = "絨絨的地圖源"
+en = "Rongrong's map source"
+ko = "Rongrong의 지도 소스"
+ja = "Rongrongのマップソース"
+de = "Kartenquelle von Rongrong"
+fr = "Source de cartes de Rongrong"
+it = "Fonte delle mappe di Rongrong"
+es-ES = "Fuente de mapas de Rongrong"
+ru = "Источник карт Rongrong"
+pl = "Źródło map Rongrong"
+pt-BR = "Fonte de mapas de Rongrong"
+
+[[map_sources]]
 id = "maps-oc2-map-bundle"
 mode = "release-tags"
 provider = "gitcode"
