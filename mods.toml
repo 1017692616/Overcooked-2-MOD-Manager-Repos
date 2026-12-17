@@ -356,13 +356,11 @@ pt-BR = "GitHub: conversun"
 
 
 [[mod_sources]]
-id = "repositories-f6assistmod"
+id = "repositories-lianying"
 region = ""
-url = "mods/mods-f6assistmod.toml"
+url = "mods/mods-lianying.toml"
 [mod_sources.nickname_i18n]
 zh-CN = "连营"
-[mod_sources.note_i18n]
-zh-CN = "F6AssistMod · 记菜器与客机移动无回拽"
 
 
 [[mod_sources]]
